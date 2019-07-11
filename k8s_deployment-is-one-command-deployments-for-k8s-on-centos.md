@@ -1,0 +1,3 @@
+install_k8s_centos_master.sh
+
+install_k8s_centos_node.sh
